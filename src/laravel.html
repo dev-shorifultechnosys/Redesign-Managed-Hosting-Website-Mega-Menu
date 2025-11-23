@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Optimized Laravel Hosting - High-performance hosting for Laravel applications with PHP 8.x, Redis, Queue workers, and more.">
+    <title>Laravel Hosting - Corefinity</title>
+    <link rel="stylesheet" href="./styles/globals.css">
+    <link rel="stylesheet" href="./styles/header.css">
+    <link rel="stylesheet" href="./styles/footer.css">
+    <link rel="stylesheet" href="./styles/solutions.css">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-content">
+                <div class="top-bar-left">
+                    <a href="tel:+1234567890">📞 +1 (234) 567-890</a>
+                    <a href="mailto:support@corefinity.com">✉️ support@corefinity.com</a>
+                </div>
+                <div class="top-bar-right">
+                    <a href="#">Client Login</a>
+                    <a href="#">Support Portal</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header (same as other pages) -->
+    <header class="header">
+        <nav class="main-nav">
+            <div class="container">
+                <div class="nav-content">
+                    <a href="./index.html" class="logo">
+                        <span class="logo-text">COREFINITY</span>
+                    </a>
+
+                    <ul class="nav-menu" id="navMenu">
+                        <li class="nav-item">
+                            <a href="./index.html" class="nav-link">Home</a>
+                        </li>
+                        
+                        <li class="nav-item has-mega">
+                            <a href="#" class="nav-link active">Solutions</a>
+                            <div class="mega-menu">
+                                <div class="mega-menu-grid">
+                                    <div class="mega-menu-column">
+                                        <h4 class="mega-menu-title">E-Commerce Platforms</h4>
+                                        <ul class="mega-menu-list">
+                                            <li class="mega-menu-item">
+                                                <a href="./magento.html" class="mega-menu-link">
+                                                    <div class="mega-menu-icon">🛍️</div>
+                                                    <div class="mega-menu-content">
+                                                        <strong>Magento Hosting</strong>
+                                                        <span>Optimized for speed</span>
+                                                    </div>
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div class="mega-menu-column">
+                                        <h4 class="mega-menu-title">Frameworks & CMS</h4>
+                                        <ul class="mega-menu-list">
+                                            <li class="mega-menu-item">
+                                                <a href="./laravel.html" class="mega-menu-link">
+                                                    <div class="mega-menu-icon">⚡</div>
+                                                    <div class="mega-menu-content">
+                                                        <strong>Laravel Hosting</strong>
+                                                        <span>Perfect for Laravel apps</span>
+                                                    </div>
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+
+                        <li class="nav-item has-dropdown">
+                            <a href="#" class="nav-link">Services</a>
+                            <div class="dropdown">
+                                <ul class="dropdown-list">
+                                    <li class="dropdown-item"><a href="#" class="dropdown-link">Migration Services</a></li>
+                                    <li class="dropdown-item"><a href="#" class="dropdown-link">Security Management</a></li>
+                                </ul>
+                            </div>
+                        </li>
+                        
+                        <li class="nav-item">
+                            <a href="./agency.html" class="nav-link">Agency</a>
+                        </li>
+                        
+                        <li class="nav-item">
+                            <a href="./support.html" class="nav-link">Support</a>
+                        </li>
+                        
+                        <li class="nav-item">
+                            <a href="#contact" class="nav-link">Contact</a>
+                        </li>
+                        
+                        <li class="nav-cta">
+                            <a href="#" class="btn btn-primary">Get Started</a>
+                        </li>
+                    </ul>
+
+                    <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Solution Hero -->
+    <section class="solution-hero">
+        <div class="container">
+            <div class="solution-hero-content">
+                <div class="solution-hero-text">
+                    <div class="solution-platform-badge">
+                        <span class="platform-icon">⚡</span>
+                        <span class="platform-name">Laravel Optimized</span>
+                    </div>
+                    <h1>Premium Laravel Hosting</h1>
+                    <p class="solution-hero-description">Deploy your Laravel applications on infrastructure built specifically for modern PHP frameworks. Get PHP 8.x, Composer, automatic deployments, queue workers, and expert support.</p>
+                    <div class="solution-hero-features">
+                        <div class="feature-badge">✓ PHP 8.x Ready</div>
+                        <div class="feature-badge">✓ Git Deploy</div>
+                        <div class="feature-badge">✓ Queue Workers</div>
+                    </div>
+                    <div class="solution-hero-cta">
+                        <a href="#" class="btn btn-primary btn-large">Start 30-Day Free Trial</a>
+                        <a href="#" class="btn btn-outline btn-large">View Pricing</a>
+                    </div>
+                </div>
+                <div class="solution-hero-visual">
+                    <div class="platform-logo-large">⚡</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Benefits -->
+    <section class="section section-gray">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Why Choose Us</span>
+                <h2>Laravel Hosting Built for Developers</h2>
+                <p>Everything you need to deploy, manage, and scale Laravel applications.</p>
+            </div>
+            
+            <div class="grid grid-3">
+                <div class="card">
+                    <div class="card-icon">🚀</div>
+                    <h3>One-Click Deploy</h3>
+                    <p>Connect your Git repository and deploy automatically with every push. Support for GitHub, GitLab, and Bitbucket.</p>
+                </div>
+                
+                <div class="card">
+                    <div class="card-icon">⚙️</div>
+                    <h3>Queue Management</h3>
+                    <p>Built-in queue workers with Horizon dashboard, automatic restarts, and Redis for queue backend.</p>
+                </div>
+                
+                <div class="card">
+                    <div class="card-icon">🔧</div>
+                    <h3>Laravel Forge Ready</h3>
+                    <p>Seamlessly integrate with Laravel Forge for advanced server management and deployment automation.</p>
+                </div>
+                
+                <div class="card">
+                    <div class="card-icon">📦</div>
+                    <h3>Composer & NPM</h3>
+                    <p>Pre-installed Composer and Node.js with automatic dependency installation on deployment.</p>
+                </div>
+                
+                <div class="card">
+                    <div class="card-icon">🔄</div>
+                    <h3>Zero-Downtime Deploy</h3>
+                    <p>Deployment strategies that ensure your application stays online during updates.</p>
+                </div>
+                
+                <div class="card">
+                    <div class="card-icon">⚡</div>
+                    <h3>Performance Tuning</h3>
+                    <p>OPcache, Redis caching, and optimized PHP-FPM configuration for maximum speed.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Specifications -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Technical Details</span>
+                <h2>Laravel-Optimized Stack</h2>
+                <p>Modern infrastructure designed for Laravel performance.</p>
+            </div>
+            
+            <div class="tech-specs-grid">
+                <div class="tech-spec-card">
+                    <div class="tech-spec-icon">🖥️</div>
+                    <h3>Server Stack</h3>
+                    <ul class="tech-spec-list">
+                        <li>NGINX with HTTP/3</li>
+                        <li>PHP 7.4, 8.0, 8.1, 8.2, 8.3</li>
+                        <li>MySQL 8.0 / PostgreSQL 14</li>
+                        <li>Redis 7.x for caching & queues</li>
+                        <li>Node.js & NPM for asset compilation</li>
+                    </ul>
+                </div>
+                
+                <div class="tech-spec-card">
+                    <div class="tech-spec-icon">🔧</div>
+                    <h3>Laravel Tools</h3>
+                    <ul class="tech-spec-list">
+                        <li>Composer pre-installed</li>
+                        <li>Laravel Scheduler (Cron)</li>
+                        <li>Queue Workers with Supervisor</li>
+                        <li>Laravel Horizon support</li>
+                        <li>Artisan command access</li>
+                        <li>Laravel Telescope ready</li>
+                    </ul>
+                </div>
+                
+                <div class="tech-spec-card">
+                    <div class="tech-spec-icon">🚀</div>
+                    <h3>Deployment</h3>
+                    <ul class="tech-spec-list">
+                        <li>Git-based deployments</li>
+                        <li>Automatic builds</li>
+                        <li>Environment management</li>
+                        <li>Rollback capability</li>
+                        <li>Staging environments</li>
+                        <li>Deployment webhooks</li>
+                    </ul>
+                </div>
+                
+                <div class="tech-spec-card">
+                    <div class="tech-spec-icon">🔐</div>
+                    <h3>Security & Monitoring</h3>
+                    <ul class="tech-spec-list">
+                        <li>Free SSL certificates</li>
+                        <li>Firewall configuration</li>
+                        <li>SSH key authentication</li>
+                        <li>Application monitoring</li>
+                        <li>Error tracking</li>
+                        <li>Performance metrics</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="section section-gray">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Pricing Plans</span>
+                <h2>Laravel Hosting Plans</h2>
+                <p>Flexible plans that scale with your Laravel applications.</p>
+            </div>
+            
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Starter</h3>
+                        <p>For small projects & MVPs</p>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="price-currency">$</span>
+                        <span class="price-amount">39</span>
+                        <span class="price-period">/month</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ 1 Application</li>
+                        <li>✓ 2 CPU Cores</li>
+                        <li>✓ 4 GB RAM</li>
+                        <li>✓ 50 GB SSD Storage</li>
+                        <li>✓ PHP 8.x</li>
+                        <li>✓ Redis & MySQL</li>
+                        <li>✓ Git Deployments</li>
+                        <li>✓ Free SSL</li>
+                        <li>✓ Email Support</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline">Get Started</a>
+                </div>
+                
+                <div class="pricing-card pricing-card-featured">
+                    <div class="pricing-badge">Most Popular</div>
+                    <div class="pricing-header">
+                        <h3>Professional</h3>
+                        <p>For production apps</p>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="price-currency">$</span>
+                        <span class="price-amount">99</span>
+                        <span class="price-period">/month</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ 3 Applications</li>
+                        <li>✓ 4 CPU Cores</li>
+                        <li>✓ 8 GB RAM</li>
+                        <li>✓ 150 GB SSD Storage</li>
+                        <li>✓ PHP 8.x</li>
+                        <li>✓ Redis & MySQL</li>
+                        <li>✓ Git Deployments</li>
+                        <li>✓ Free SSL</li>
+                        <li>✓ Priority Support 24/7</li>
+                        <li>✓ Queue Workers</li>
+                        <li>✓ Staging Environments</li>
+                    </ul>
+                    <a href="#" class="btn btn-primary">Get Started</a>
+                </div>
+                
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Business</h3>
+                        <p>For high-traffic apps</p>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="price-currency">$</span>
+                        <span class="price-amount">199</span>
+                        <span class="price-period">/month</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ 10 Applications</li>
+                        <li>✓ 8 CPU Cores</li>
+                        <li>✓ 16 GB RAM</li>
+                        <li>✓ 300 GB SSD Storage</li>
+                        <li>✓ PHP 8.x</li>
+                        <li>✓ Redis & MySQL</li>
+                        <li>✓ Git Deployments</li>
+                        <li>✓ Free SSL</li>
+                        <li>✓ Dedicated Support</li>
+                        <li>✓ Queue Workers</li>
+                        <li>✓ Multiple Staging Envs</li>
+                        <li>✓ Advanced Monitoring</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Migration Process -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Easy Setup</span>
+                <h2>Deploy Your Laravel App in Minutes</h2>
+                <p>Get your application running quickly with our streamlined deployment process.</p>
+            </div>
+            
+            <div class="process-steps">
+                <div class="process-step">
+                    <div class="step-number">1</div>
+                    <h3>Connect Repository</h3>
+                    <p>Link your GitHub, GitLab, or Bitbucket repository to Corefinity.</p>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-number">2</div>
+                    <h3>Configure Environment</h3>
+                    <p>Set environment variables and configure deployment settings.</p>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-number">3</div>
+                    <h3>Deploy Application</h3>
+                    <p>Automatic deployment with dependency installation and migrations.</p>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-number">4</div>
+                    <h3>Go Live</h3>
+                    <p>Point your domain and your Laravel app is live!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section section-dark">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Deploy Your Laravel App?</h2>
+                <p>Join thousands of developers who trust Corefinity for Laravel hosting. Start your free trial today.</p>
+                <div class="cta-buttons">
+                    <a href="#" class="btn btn-primary btn-large">Start Free Trial</a>
+                    <a href="#" class="btn btn-secondary btn-large">Talk to Expert</a>
+                </div>
+                <p class="cta-note">No credit card required • Free migration • 30-day money-back guarantee</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-main">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-column footer-about">
+                        <a href="./index.html" class="footer-logo">COREFINITY</a>
+                        <p>Premium managed hosting solutions designed for modern web applications.</p>
+                        <div class="footer-social">
+                            <a href="#" class="social-link" aria-label="Facebook">f</a>
+                            <a href="#" class="social-link" aria-label="Twitter">𝕏</a>
+                            <a href="#" class="social-link" aria-label="LinkedIn">in</a>
+                            <a href="#" class="social-link" aria-label="GitHub">⚡</a>
+                        </div>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4>Solutions</h4>
+                        <ul class="footer-list">
+                            <li><a href="./magento.html">Magento Hosting</a></li>
+                            <li><a href="./laravel.html">Laravel Hosting</a></li>
+                            <li><a href="#">WordPress Hosting</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4>Company</h4>
+                        <ul class="footer-list">
+                            <li><a href="#">About Us</a></li>
+                            <li><a href="./agency.html">For Agencies</a></li>
+                            <li><a href="#">Careers</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4>Support</h4>
+                        <ul class="footer-list">
+                            <li><a href="./support.html">Support Center</a></li>
+                            <li><a href="#">Documentation</a></li>
+                            <li><a href="#">Contact Us</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <div class="footer-contact-info">
+                            <div class="contact-item">
+                                <span class="contact-icon">📧</span>
+                                <span>support@corefinity.com</span>
+                            </div>
+                            <div class="contact-item">
+                                <span class="contact-icon">📞</span>
+                                <span>+1 (234) 567-890</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-content">
+                    <p class="footer-copyright">&copy; 2025 Corefinity. All rights reserved.</p>
+                    <ul class="footer-links">
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./scripts/main.js"></script>
+</body>
+</html>
